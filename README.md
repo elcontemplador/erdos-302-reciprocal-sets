@@ -21,6 +21,8 @@ Here $0.222820<\alpha<0.222821$. The added proportion tends to zero. This statem
 
 The starting point is [B. L. Koch, version 2.0, Theorem 1](https://doi.org/10.5281/zenodo.25133152), which guarantees more than 68% from $2^{30}$ up to but excluding $2^{406}$. Our recurrence permits overlapping blocks of multiples of large primes. A parity argument controls triples crossing the blocks, and we charge all shared entries. We then propagate the gains using explicit estimates for sums of reciprocal primes. A comparison of twelve moments continues the estimate to arbitrarily large heights.
 
+**[External AI review · VERIFIED](https://erdosproblemaday.com/submission/bp6485)** on 26 December 2026 for the large-prime bounds, including the other heights in the table. The reviewer read the recurrence and the twelve-moment comparison, ran both checkers and independently checked 96 sets. The prime estimates were taken as cited. The separate results below fall outside this verdict.
+
 ### Shortest verification route
 
 Read [the recurrence, numerical estimates and continuation](interval/PRIMES.md) and run either program from the repository root with Python 3.11 or later. Each checks all 608 finite witnesses and all numerical inequalities needed for the theorem. The second uses a separate implementation.

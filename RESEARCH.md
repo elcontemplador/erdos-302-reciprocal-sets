@@ -36,4 +36,6 @@ The two improvements can be added once each. The two independent verifiers and t
 
 ## Review status
 
-Adversarial reviews were performed by AI agents from the same model family. The finite computations are reproducible with the supplied certificates. These are research notes, with no claim of human refereeing, optimal constants or a solution of the limiting-density problem.
+[Erdős Problem a Day](https://erdosproblemaday.com/submission/bp6485) returned VERIFIED for the prime construction on 26 December 2026. A Claude Opus 5.5 reviewer ran both checkers in the [small snapshot](https://github.com/elcontemplador/erdos-302-reciprocal-sets/tree/e8defb5f8402fc177a9f8a141825f1e29416ba40), rechecked 96 of the 608 sets independently, and read the overlap argument and twelve-moment comparison. The explicit estimates of Dusart and Rosser–Schoenfeld were taken from their published statements. The finite exact computations and density analysis were outside this review.
+
+Our internal adversarial reviews were performed by AI agents from the same model family. The finite computations are reproducible with the supplied certificates. These are research notes, with no claim of human refereeing, optimal constants or a solution of the limiting-density problem.
