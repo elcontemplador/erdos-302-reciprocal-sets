@@ -4,7 +4,7 @@
 
 Write $f(n)$ for the maximum size of a subset of $[n]$ without a triple of distinct elements satisfying $1/a=1/b+1/c$. Let $R(n)=n-f(n)$. This is the minimum number of vertices meeting all triples, called the minimum cover size. Each row of [values.txt](values.txt) gives an integer $n$ and the exact value of $f(n)$.
 
-The extension starts at 1782. For instance, $f(1782)=1470$, $f(1788)=1475$ and $f(2028)=1676$. The entire table is proved here independently of earlier values. These finite computations give no value for the asymptotic density.
+The extension covers all 399 values from 1782 through 2180. For instance, $f(1782)=1470$, $f(1788)=1475$, $f(2028)=1676$, $f(2177)=f(2178)=1797$ and $f(2180)=1799$. The entire table is proved here independently of earlier values. These finite computations give no value for the asymptotic density.
 
 ## Reproduction
 

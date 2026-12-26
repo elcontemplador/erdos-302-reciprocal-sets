@@ -38,7 +38,7 @@ For this result only the [interval directory](interval/) is needed. A [small sna
 
 | Question | Result | Where to check |
 | --- | --- | --- |
-| What happens at the first gap in the consecutive table? | Exact values from 1782 through 2141. Of these 360 entries, 314 had no exact value in the specific [table of bounds](https://doi.org/10.5281/zenodo.24447987) used for comparison. | [Proof and two checkers](finite/README.md) · [Values](finite/values.txt) |
+| What happens at the first gap in the consecutive table? | Exact values from 1782 through 2180. Of these 399 entries, 353 had no exact value in the specific [table of bounds](https://doi.org/10.5281/zenodo.24447987) used for comparison. | [Proof and two checkers](finite/README.md) · [Values](finite/values.txt) |
 | How fast does $f(N)/N$ converge? | An unconditional $O((\log N)^{-\delta}(\log\log N)^{-\nu})$ estimate at the exact balanced powers, $\delta\approx0.00721458461$ and $\nu\approx0.58228029938$. | [Weighted deletion and transfer](rate/RATE.md) · [Applications](rate/APPLICATIONS.md) |
 | What follows from earlier estimates for the losses in a construction? | **Conditional** on the detailed estimates in Koch and Bitmatico, $C>0.62566398$. The earlier numerical bound alone would not suffice. | [Hypotheses and proof](density/TRANSFER.md) · [Replication and credit](density/README.md) |
 
